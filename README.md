@@ -7,9 +7,9 @@ Development Tools: Visual Studio, Unity, GitHub\
 Creative Tools: Audacity, Pixlr, Shotcut\
 Data and Productivity: Excel, Powerpoint, Word, PowerBI\
 
-Currently learning: Pandas, Numpy, Matplotlib\
+Currently learning: Pandas, Numpy, Matplotli
 
-I have some projects built which will be populated below as I finish them!\
+I have some projects built which will be populated below as I finish them!
 
 <!--
 **Kasen-M-B/Kasen-M-B** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
