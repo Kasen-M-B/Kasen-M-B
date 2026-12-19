@@ -14,6 +14,7 @@ Currently learning: Pandas, Numpy, Matplotlib, and web development with ASP.net
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
+<!--
 ![](https://github-contributor-stats.vercel.app/api?username=Kasen-M-B&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 <!--
